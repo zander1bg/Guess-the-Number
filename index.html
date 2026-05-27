@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="card">
+        
+        <h1>Познай числото</h1>
+        <h4>Мисля си число от 1 до 100</h4>
+        <input type="number" class="js-input-number" autocomplete="off">
+        <button onclick="guess()" class="js-guess-number">Познай</button>
+
+        <p class="moves">Опити:</p>
+        <p class="result">Чакам твоя опит...</p>
+        <button onclick="newGame()">Нова игра</button>
+        <p>История:</p>
+        <p class="history"></p>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
